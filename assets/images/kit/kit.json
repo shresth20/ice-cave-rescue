@@ -1,0 +1,215 @@
+{
+ "frames": {
+  "coil": {
+   "frame": {
+    "x": 1598,
+    "y": 4,
+    "w": 342,
+    "h": 201
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 342,
+    "h": 201
+   },
+   "sourceSize": {
+    "w": 342,
+    "h": 201
+   }
+  },
+  "ice_a": {
+   "frame": {
+    "x": 1364,
+    "y": 4,
+    "w": 230,
+    "h": 220
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 230,
+    "h": 220
+   },
+   "sourceSize": {
+    "w": 230,
+    "h": 220
+   }
+  },
+  "ice_b": {
+   "frame": {
+    "x": 1130,
+    "y": 4,
+    "w": 230,
+    "h": 221
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 230,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 230,
+    "h": 221
+   }
+  },
+  "icicles": {
+   "frame": {
+    "x": 341,
+    "y": 334,
+    "w": 310,
+    "h": 131
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 310,
+    "h": 131
+   },
+   "sourceSize": {
+    "w": 310,
+    "h": 131
+   }
+  },
+  "ring": {
+   "frame": {
+    "x": 182,
+    "y": 334,
+    "w": 155,
+    "h": 187
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 155,
+    "h": 187
+   },
+   "sourceSize": {
+    "w": 155,
+    "h": 187
+   }
+  },
+  "ring_red": {
+   "frame": {
+    "x": 4,
+    "y": 334,
+    "w": 174,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 174,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 174,
+    "h": 200
+   }
+  },
+  "rocks": {
+   "frame": {
+    "x": 591,
+    "y": 4,
+    "w": 535,
+    "h": 320
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 535,
+    "h": 320
+   },
+   "sourceSize": {
+    "w": 535,
+    "h": 320
+   }
+  },
+  "rope": {
+   "frame": {
+    "x": 982,
+    "y": 334,
+    "w": 348,
+    "h": 47
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 348,
+    "h": 47
+   },
+   "sourceSize": {
+    "w": 348,
+    "h": 47
+   }
+  },
+  "scaffold": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 583,
+    "h": 326
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 583,
+    "h": 326
+   },
+   "sourceSize": {
+    "w": 583,
+    "h": 326
+   }
+  },
+  "snowcap": {
+   "frame": {
+    "x": 655,
+    "y": 334,
+    "w": 323,
+    "h": 99
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 323,
+    "h": 99
+   },
+   "sourceSize": {
+    "w": 323,
+    "h": 99
+   }
+  }
+ },
+ "anchors": {},
+ "meta": {
+  "app": "ice-cave-rescue/tools/pack_atlas.py",
+  "image": "kit.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1944,
+   "h": 538
+  },
+  "scale": "1"
+ }
+}

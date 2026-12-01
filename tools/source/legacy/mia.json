@@ -1,0 +1,135 @@
+{
+ "frames": {
+  "cheer": {
+   "frame": {
+    "x": 219,
+    "y": 4,
+    "w": 206,
+    "h": 382
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 206,
+    "h": 382
+   },
+   "sourceSize": {
+    "w": 206,
+    "h": 382
+   }
+  },
+  "gasp": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 211,
+    "h": 386
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 386
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 386
+   }
+  },
+  "highfive": {
+   "frame": {
+    "x": 429,
+    "y": 4,
+    "w": 217,
+    "h": 373
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 217,
+    "h": 373
+   },
+   "sourceSize": {
+    "w": 217,
+    "h": 373
+   }
+  },
+  "hopeful": {
+   "frame": {
+    "x": 876,
+    "y": 4,
+    "w": 167,
+    "h": 368
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 167,
+    "h": 368
+   },
+   "sourceSize": {
+    "w": 167,
+    "h": 368
+   }
+  },
+  "wave": {
+   "frame": {
+    "x": 650,
+    "y": 4,
+    "w": 222,
+    "h": 370
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 222,
+    "h": 370
+   },
+   "sourceSize": {
+    "w": 222,
+    "h": 370
+   }
+  },
+  "worried": {
+   "frame": {
+    "x": 1047,
+    "y": 4,
+    "w": 162,
+    "h": 367
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 162,
+    "h": 367
+   },
+   "sourceSize": {
+    "w": 162,
+    "h": 367
+   }
+  }
+ },
+ "anchors": {},
+ "meta": {
+  "app": "ice-cave-rescue/tools/pack_atlas.py",
+  "image": "mia.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1213,
+   "h": 394
+  },
+  "scale": "1"
+ }
+}

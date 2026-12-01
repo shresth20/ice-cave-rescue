@@ -1,0 +1,175 @@
+{
+ "frames": {
+  "cheer": {
+   "frame": {
+    "x": 677,
+    "y": 4,
+    "w": 206,
+    "h": 330
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 206,
+    "h": 330
+   },
+   "sourceSize": {
+    "w": 206,
+    "h": 330
+   }
+  },
+  "climb": {
+   "frame": {
+    "x": 4,
+    "y": 4,
+    "w": 155,
+    "h": 346
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 155,
+    "h": 346
+   },
+   "sourceSize": {
+    "w": 155,
+    "h": 346
+   }
+  },
+  "dangle": {
+   "frame": {
+    "x": 163,
+    "y": 4,
+    "w": 194,
+    "h": 344
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 194,
+    "h": 344
+   },
+   "sourceSize": {
+    "w": 194,
+    "h": 344
+   }
+  },
+  "hang": {
+   "frame": {
+    "x": 361,
+    "y": 4,
+    "w": 140,
+    "h": 342
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 342
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 342
+   }
+  },
+  "idle": {
+   "frame": {
+    "x": 505,
+    "y": 4,
+    "w": 168,
+    "h": 339
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 168,
+    "h": 339
+   },
+   "sourceSize": {
+    "w": 168,
+    "h": 339
+   }
+  },
+  "rappel": {
+   "frame": {
+    "x": 887,
+    "y": 4,
+    "w": 254,
+    "h": 302
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 254,
+    "h": 302
+   },
+   "sourceSize": {
+    "w": 254,
+    "h": 302
+   }
+  },
+  "slip": {
+   "frame": {
+    "x": 1145,
+    "y": 4,
+    "w": 276,
+    "h": 276
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 276,
+    "h": 276
+   },
+   "sourceSize": {
+    "w": 276,
+    "h": 276
+   }
+  },
+  "walk": {
+   "frame": {
+    "x": 1425,
+    "y": 4,
+    "w": 237,
+    "h": 275
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 237,
+    "h": 275
+   },
+   "sourceSize": {
+    "w": 237,
+    "h": 275
+   }
+  }
+ },
+ "anchors": {},
+ "meta": {
+  "app": "ice-cave-rescue/tools/pack_atlas.py",
+  "image": "arjun.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1666,
+   "h": 354
+  },
+  "scale": "1"
+ }
+}

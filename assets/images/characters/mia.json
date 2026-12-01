@@ -1,0 +1,667 @@
+{
+ "frames": {
+  "cheer_1": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 242,
+    "h": 330
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 242,
+    "h": 330
+   },
+   "sourceSize": {
+    "w": 242,
+    "h": 330
+   }
+  },
+  "cheer_2": {
+   "frame": {
+    "x": 246,
+    "y": 2,
+    "w": 242,
+    "h": 330
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 242,
+    "h": 330
+   },
+   "sourceSize": {
+    "w": 242,
+    "h": 330
+   }
+  },
+  "cheer_3": {
+   "frame": {
+    "x": 490,
+    "y": 2,
+    "w": 242,
+    "h": 330
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 242,
+    "h": 330
+   },
+   "sourceSize": {
+    "w": 242,
+    "h": 330
+   }
+  },
+  "cheer_4": {
+   "frame": {
+    "x": 734,
+    "y": 2,
+    "w": 242,
+    "h": 330
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 242,
+    "h": 330
+   },
+   "sourceSize": {
+    "w": 242,
+    "h": 330
+   }
+  },
+  "wave_1": {
+   "frame": {
+    "x": 978,
+    "y": 2,
+    "w": 216,
+    "h": 318
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 216,
+    "h": 318
+   },
+   "sourceSize": {
+    "w": 216,
+    "h": 318
+   }
+  },
+  "wave_2": {
+   "frame": {
+    "x": 1196,
+    "y": 2,
+    "w": 216,
+    "h": 318
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 216,
+    "h": 318
+   },
+   "sourceSize": {
+    "w": 216,
+    "h": 318
+   }
+  },
+  "wave_3": {
+   "frame": {
+    "x": 1414,
+    "y": 2,
+    "w": 216,
+    "h": 318
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 216,
+    "h": 318
+   },
+   "sourceSize": {
+    "w": 216,
+    "h": 318
+   }
+  },
+  "wave_4": {
+   "frame": {
+    "x": 1632,
+    "y": 2,
+    "w": 216,
+    "h": 318
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 216,
+    "h": 318
+   },
+   "sourceSize": {
+    "w": 216,
+    "h": 318
+   }
+  },
+  "hopeful_1": {
+   "frame": {
+    "x": 1850,
+    "y": 2,
+    "w": 176,
+    "h": 316
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 316
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 316
+   }
+  },
+  "hopeful_2": {
+   "frame": {
+    "x": 2,
+    "y": 334,
+    "w": 176,
+    "h": 316
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 316
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 316
+   }
+  },
+  "hopeful_3": {
+   "frame": {
+    "x": 180,
+    "y": 334,
+    "w": 176,
+    "h": 316
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 316
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 316
+   }
+  },
+  "hopeful_4": {
+   "frame": {
+    "x": 358,
+    "y": 334,
+    "w": 176,
+    "h": 316
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 316
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 316
+   }
+  },
+  "highfive_1": {
+   "frame": {
+    "x": 536,
+    "y": 334,
+    "w": 244,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 244,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 244,
+    "h": 312
+   }
+  },
+  "highfive_2": {
+   "frame": {
+    "x": 782,
+    "y": 334,
+    "w": 244,
+    "h": 312
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 244,
+    "h": 312
+   },
+   "sourceSize": {
+    "w": 244,
+    "h": 312
+   }
+  },
+  "happy_1": {
+   "frame": {
+    "x": 1028,
+    "y": 334,
+    "w": 174,
+    "h": 286
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 174,
+    "h": 286
+   },
+   "sourceSize": {
+    "w": 174,
+    "h": 286
+   }
+  },
+  "happy_2": {
+   "frame": {
+    "x": 1204,
+    "y": 334,
+    "w": 174,
+    "h": 286
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 174,
+    "h": 286
+   },
+   "sourceSize": {
+    "w": 174,
+    "h": 286
+   }
+  },
+  "gasp_1": {
+   "frame": {
+    "x": 1380,
+    "y": 334,
+    "w": 244,
+    "h": 286
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 244,
+    "h": 286
+   },
+   "sourceSize": {
+    "w": 244,
+    "h": 286
+   }
+  },
+  "gasp_2": {
+   "frame": {
+    "x": 1626,
+    "y": 334,
+    "w": 244,
+    "h": 286
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 244,
+    "h": 286
+   },
+   "sourceSize": {
+    "w": 244,
+    "h": 286
+   }
+  },
+  "sad_1": {
+   "frame": {
+    "x": 1872,
+    "y": 334,
+    "w": 152,
+    "h": 282
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 152,
+    "h": 282
+   },
+   "sourceSize": {
+    "w": 152,
+    "h": 282
+   }
+  },
+  "sad_2": {
+   "frame": {
+    "x": 2,
+    "y": 652,
+    "w": 152,
+    "h": 282
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 152,
+    "h": 282
+   },
+   "sourceSize": {
+    "w": 152,
+    "h": 282
+   }
+  },
+  "worried_1": {
+   "frame": {
+    "x": 156,
+    "y": 652,
+    "w": 176,
+    "h": 280
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 280
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 280
+   }
+  },
+  "worried_2": {
+   "frame": {
+    "x": 334,
+    "y": 652,
+    "w": 176,
+    "h": 280
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 280
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 280
+   }
+  }
+ },
+ "anchors": {
+  "hopeful_1": {
+   "feet": [
+    0.5,
+    0.9747
+   ]
+  },
+  "hopeful_2": {
+   "feet": [
+    0.5,
+    0.9747
+   ]
+  },
+  "hopeful_3": {
+   "feet": [
+    0.5,
+    0.9747
+   ]
+  },
+  "hopeful_4": {
+   "feet": [
+    0.5,
+    0.9747
+   ]
+  },
+  "wave_1": {
+   "feet": [
+    0.5,
+    0.9748
+   ]
+  },
+  "wave_2": {
+   "feet": [
+    0.5,
+    0.9748
+   ]
+  },
+  "wave_3": {
+   "feet": [
+    0.5,
+    0.9748
+   ]
+  },
+  "wave_4": {
+   "feet": [
+    0.5,
+    0.9748
+   ]
+  },
+  "happy_1": {
+   "feet": [
+    0.5,
+    0.972
+   ]
+  },
+  "happy_2": {
+   "feet": [
+    0.5,
+    0.972
+   ]
+  },
+  "sad_1": {
+   "feet": [
+    0.5,
+    0.9716
+   ]
+  },
+  "sad_2": {
+   "feet": [
+    0.5,
+    0.9716
+   ]
+  },
+  "worried_1": {
+   "feet": [
+    0.5,
+    0.9714
+   ]
+  },
+  "worried_2": {
+   "feet": [
+    0.5,
+    0.9714
+   ]
+  },
+  "gasp_1": {
+   "feet": [
+    0.5,
+    0.9685
+   ]
+  },
+  "gasp_2": {
+   "feet": [
+    0.5,
+    0.9685
+   ]
+  },
+  "cheer_1": {
+   "feet": [
+    0.5,
+    0.9727
+   ]
+  },
+  "cheer_2": {
+   "feet": [
+    0.5,
+    0.9727
+   ]
+  },
+  "cheer_3": {
+   "feet": [
+    0.5,
+    0.9727
+   ]
+  },
+  "cheer_4": {
+   "feet": [
+    0.5,
+    0.9727
+   ]
+  },
+  "highfive_1": {
+   "feet": [
+    0.5,
+    0.9712
+   ]
+  },
+  "highfive_2": {
+   "feet": [
+    0.5,
+    0.9712
+   ]
+  }
+ },
+ "meta": {
+  "image": "mia.png",
+  "size": {
+   "w": 2028,
+   "h": 936
+  },
+  "scale": "1",
+  "stand": 300,
+  "anims": {
+   "hopeful": {
+    "frames": [
+     "hopeful_1",
+     "hopeful_2",
+     "hopeful_3",
+     "hopeful_4"
+    ],
+    "fps": 4,
+    "play": "pingpong",
+    "cycle": "loop"
+   },
+   "wave": {
+    "frames": [
+     "wave_1",
+     "wave_2",
+     "wave_3",
+     "wave_4"
+    ],
+    "fps": 5,
+    "play": "pingpong",
+    "cycle": "loop"
+   },
+   "happy": {
+    "frames": [
+     "happy_1",
+     "happy_2"
+    ],
+    "fps": 4,
+    "play": "pingpong",
+    "cycle": "loop"
+   },
+   "sad": {
+    "frames": [
+     "sad_1",
+     "sad_2"
+    ],
+    "fps": 1.5,
+    "play": "pingpong",
+    "cycle": "loop"
+   },
+   "worried": {
+    "frames": [
+     "worried_1",
+     "worried_2"
+    ],
+    "fps": 5,
+    "play": "pingpong",
+    "cycle": "loop"
+   },
+   "gasp": {
+    "frames": [
+     "gasp_1",
+     "gasp_2"
+    ],
+    "fps": 4,
+    "play": "once",
+    "cycle": "loop"
+   },
+   "cheer": {
+    "frames": [
+     "cheer_1",
+     "cheer_2",
+     "cheer_3",
+     "cheer_4"
+    ],
+    "fps": 7,
+    "play": "loop",
+    "cycle": "loop"
+   },
+   "highfive": {
+    "frames": [
+     "highfive_1",
+     "highfive_2"
+    ],
+    "fps": 4,
+    "play": "pingpong",
+    "cycle": "loop"
+   }
+  }
+ }
+}

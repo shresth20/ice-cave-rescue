@@ -1,0 +1,204 @@
+{
+ "sprites": {
+  "arjun.idle": {
+   "src": "arjun.idle.png",
+   "frames": 4,
+   "cols": 4,
+   "fw": 162,
+   "fh": 322,
+   "anchorY": 0.9752,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.look": {
+   "src": "arjun.look.png",
+   "frames": 2,
+   "cols": 2,
+   "fw": 162,
+   "fh": 320,
+   "anchorY": 0.9719,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.climb": {
+   "src": "arjun.climb.png",
+   "frames": 8,
+   "cols": 8,
+   "fw": 172,
+   "fh": 312,
+   "anchorY": 0.9647,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.hang": {
+   "src": "arjun.hang.png",
+   "frames": 4,
+   "cols": 4,
+   "fw": 230,
+   "fh": 326,
+   "anchorY": 0.9693,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.rappel": {
+   "src": "arjun.rappel.png",
+   "frames": 4,
+   "cols": 4,
+   "fw": 360,
+   "fh": 268,
+   "anchorY": 0.9664,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.walk": {
+   "src": "arjun.walk.png",
+   "frames": 8,
+   "cols": 8,
+   "fw": 250,
+   "fh": 278,
+   "anchorY": 0.964,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.clip": {
+   "src": "arjun.clip.png",
+   "frames": 8,
+   "cols": 8,
+   "fw": 268,
+   "fh": 286,
+   "anchorY": 0.965,
+   "loop": false,
+   "scaleAdjust": 1.0
+  },
+  "arjun.cheer": {
+   "src": "arjun.cheer.png",
+   "frames": 8,
+   "cols": 8,
+   "fw": 270,
+   "fh": 352,
+   "anchorY": 0.9688,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.celebrate": {
+   "src": "arjun.celebrate.png",
+   "frames": 4,
+   "cols": 4,
+   "fw": 330,
+   "fh": 356,
+   "anchorY": 0.9775,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.joy": {
+   "src": "arjun.joy.png",
+   "frames": 4,
+   "cols": 4,
+   "fw": 348,
+   "fh": 332,
+   "anchorY": 0.9699,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.sad": {
+   "src": "arjun.sad.png",
+   "frames": 2,
+   "cols": 2,
+   "fw": 178,
+   "fh": 288,
+   "anchorY": 0.9722,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "arjun.happy": {
+   "src": "arjun.happy.png",
+   "frames": 2,
+   "cols": 2,
+   "fw": 192,
+   "fh": 300,
+   "anchorY": 0.9733,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "mia.hopeful": {
+   "src": "mia.hopeful.png",
+   "frames": 4,
+   "cols": 4,
+   "fw": 176,
+   "fh": 316,
+   "anchorY": 0.9747,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "mia.wave": {
+   "src": "mia.wave.png",
+   "frames": 4,
+   "cols": 4,
+   "fw": 216,
+   "fh": 318,
+   "anchorY": 0.9748,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "mia.happy": {
+   "src": "mia.happy.png",
+   "frames": 2,
+   "cols": 2,
+   "fw": 174,
+   "fh": 286,
+   "anchorY": 0.972,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "mia.sad": {
+   "src": "mia.sad.png",
+   "frames": 2,
+   "cols": 2,
+   "fw": 152,
+   "fh": 282,
+   "anchorY": 0.9716,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "mia.worried": {
+   "src": "mia.worried.png",
+   "frames": 2,
+   "cols": 2,
+   "fw": 176,
+   "fh": 280,
+   "anchorY": 0.9714,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "mia.gasp": {
+   "src": "mia.gasp.png",
+   "frames": 2,
+   "cols": 2,
+   "fw": 244,
+   "fh": 286,
+   "anchorY": 0.9685,
+   "loop": false,
+   "scaleAdjust": 1.0
+  },
+  "mia.cheer": {
+   "src": "mia.cheer.png",
+   "frames": 4,
+   "cols": 4,
+   "fw": 242,
+   "fh": 330,
+   "anchorY": 0.9727,
+   "loop": true,
+   "scaleAdjust": 1.0
+  },
+  "mia.highfive": {
+   "src": "mia.highfive.png",
+   "frames": 2,
+   "cols": 2,
+   "fw": 244,
+   "fh": 312,
+   "anchorY": 0.9712,
+   "loop": true,
+   "scaleAdjust": 1.0
+  }
+ }
+}
